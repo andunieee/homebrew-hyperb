@@ -1,6 +1,6 @@
 cask "hyperb" do
   version "1.9"
-  sha256 "67557583ff77aae0c8f15e817e4d12c0a0c9ca8fef2746036fdbbd2ec733eaf5"
+  sha256 "0824cb768e38c470524f967bdde0807c2d6a4fbf3c9668e345c98848fe9dbc91"
 
   url "https://github.com/hypereffect/hyperb/releases/download/desktop-1-9/hyperb-desktop-macos-arm64-v#{version}.zip"
   name "hyperb"
