@@ -1,8 +1,8 @@
 cask "hyperb" do
-  version "1.8"
-  sha256 "62e6bfc3509cd40f23540030fda764247ef3441a2b946587c82f7228b52f4605"
+  version "1.9"
+  sha256 "67557583ff77aae0c8f15e817e4d12c0a0c9ca8fef2746036fdbbd2ec733eaf5"
 
-  url "https://github.com/hypereffect/hyperb/releases/download/desktop-1-8/hyperb-desktop-macos-arm64-v#{version}.zip"
+  url "https://github.com/hypereffect/hyperb/releases/download/desktop-1-9/hyperb-desktop-macos-arm64-v#{version}.zip"
   name "hyperb"
   desc "A browser for hypereffect apps"
   homepage "https://github.com/hypereffect/hyperb"
